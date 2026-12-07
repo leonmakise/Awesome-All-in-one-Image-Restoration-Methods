@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-153-blue?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-160-blue?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="Paper count"></a>
   <a href="#explore"><img src="https://img.shields.io/badge/topics-12-teal?style=flat-square&amp;labelColor=182337&amp;color=a8cfff" alt="Research topic count"></a>
   <a href="#benchmarks-and-metrics"><img src="https://img.shields.io/badge/datasets-19-orange?style=flat-square&amp;labelColor=182337&amp;color=9bc9bd" alt="Dataset count"></a>
   <a href="https://github.com/leonmakise/Awesome-All-in-one-Image-Restoration-Methods/stargazers"><img src="https://img.shields.io/github/stars/leonmakise/Awesome-All-in-one-Image-Restoration-Methods?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="GitHub stars"></a>
@@ -37,11 +37,11 @@ Browse papers by topic and publication year. Each paper appears once; **Code** l
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><a href="#all-in-one-image-restoration"><strong>🧩 All-in-One Restoration</strong></a><br><sub>74 papers · Unified models and experts</sub></td>
+    <td width="50%" valign="top"><a href="#all-in-one-image-restoration"><strong>🧩 All-in-One Restoration</strong></a><br><sub>76 papers · Unified models and experts</sub></td>
     <td width="50%" valign="top"><a href="#adverse-weather-removal"><strong>🌦️ Adverse Weather</strong></a><br><sub>31 papers · Rain · haze · snow</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#agentic-image-restoration"><strong>🤖 Agentic Restoration</strong></a><br><sub>11 papers · Planning · tools · feedback</sub></td>
+    <td width="50%" valign="top"><a href="#agentic-image-restoration"><strong>🤖 Agentic Restoration</strong></a><br><sub>14 papers · Planning · tools · feedback</sub></td>
     <td width="50%" valign="top"><a href="#medical-image-restoration"><strong>🩺 Medical Imaging</strong></a><br><sub>10 papers · Medical image enhancement</sub></td>
   </tr>
   <tr>
@@ -49,8 +49,8 @@ Browse papers by topic and publication year. Each paper appears once; **Code** l
     <td width="50%" valign="top"><a href="#microscopy-and-bioimage-restoration"><strong>🔬 Microscopy &amp; Bioimaging</strong></a><br><sub>3 papers · Cells · fluorescence</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#underwater-image-restoration"><strong>🌊 Underwater Imaging</strong></a><br><sub>3 papers · Color · visibility</sub></td>
-    <td width="50%" valign="top"><a href="#document-image-restoration"><strong>📄 Document Restoration</strong></a><br><sub>1 paper · Document enhancement</sub></td>
+    <td width="50%" valign="top"><a href="#underwater-image-restoration"><strong>🌊 Underwater Imaging</strong></a><br><sub>4 papers · Color · visibility</sub></td>
+    <td width="50%" valign="top"><a href="#document-image-restoration"><strong>📄 Document Restoration</strong></a><br><sub>2 papers · Document enhancement</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#video-restoration"><strong>🎞️ Video Restoration</strong></a><br><sub>6 papers · Temporal restoration</sub></td>
@@ -182,9 +182,11 @@ Unified restoration methods, from degradation representations and visual prompts
 | DFC | [Degradation Frequency Curve: An Explicit Frequency-Quantified Representation for All-in-One Image Restoration](https://arxiv.org/abs/2605.17506) | arXiv 2026 | — |
 | DPC-Net | [DPC-Net: Dual-Prior Collaborative Network for All-in-One Image Restoration](https://arxiv.org/abs/2608.20141) | arXiv 2026 | — |
 | Dual-Ambiguity | [What to Remove, What to Preserve: Dual-Ambiguity Rectification for All-in-One Image Restoration](https://arxiv.org/abs/2607.28526) | arXiv 2026 | — |
+| ExplicitIR | [ExplicitIR: Explicit Spatial Policy Fields for All-in-One Image Restoration](https://arxiv.org/abs/2611.22222) | arXiv 2026 | - |
 | M2IR | [M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts](https://arxiv.org/abs/2603.14816) | arXiv 2026 | [Project](https://github.com/Im34v/M2IR) |
 | MiM-DiT | [MiM-DiT: MoE in MoE with Diffusion Transformers for All-in-One Image Restoration](https://arxiv.org/abs/2603.02710) | arXiv 2026 | [Project](https://github.com/kkkls/MIM-DiT) |
 | MoFE-MLLM | [Leveraging Multimodal Large Language Models for All-in-One Image Restoration via a Mixture of Frequency Experts](https://arxiv.org/abs/2605.11444) | arXiv 2026 | — |
+| SASFormer | [SASFormer: Stage-Aware Selective Attention Transformer for All-in-One Blind Image Restoration](https://arxiv.org/abs/2611.00523) | arXiv 2026 | - |
 | SpikeRestormer | [SpikeRestormer: Towards Energy-Efficient All-in-One Image Restoration via Unified Event Reasoning](https://arxiv.org/abs/2608.02290) | arXiv 2026 | — |
 | UnSCAR | [UnSCAR: Universal, Scalable, Controllable, and Adaptable Image Restoration](https://arxiv.org/abs/2603.07406) | arXiv 2026 | — |
 | WaFIR | [WaFIR: Wavelet-Fourier Mixture-of-Experts with Subband-Adaptive Routing for Blind All-in-One Image Restoration](https://arxiv.org/abs/2610.29108) | arXiv 2026 | — |
@@ -258,6 +260,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | :--- | :--- | :---: | :---: |
 | DGCL-UIE | [DGCL-UIE: Degradation-guided collaborative learning for all-in-one underwater image enhancement](https://doi.org/10.1016/j.optlastec.2026.115038) | Optics & Laser Technology 2026 | — |
 | DIE2UIE | [Underwater image enhancement via degradation information extraction and guidance](https://doi.org/10.1016/j.patcog.2026.113121) | Pattern Recognition 2026 | [Code](https://github.com/Wang-FuKuan/DIE2UIE) |
+| PROTEUS | [Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control](https://arxiv.org/abs/2608.08661) | arXiv 2026 | - |
 | UniUIR | [Considering Underwater Image Restoration as an All-in-One Learner](https://ieeexplore.ieee.org/document/11202372) | TIP 2025 | [Code](https://github.com/House-yuyu/UniUIR) |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
@@ -309,6 +312,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | Method | Paper | Venue | Code |
 | :--- | :--- | :---: | :---: |
 | DocRes | [DocRes: A Generalist Model Toward Unifying Document Image Restoration Tasks](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_DocRes_A_Generalist_Model_Toward_Unifying_Document_Image_Restoration_Tasks_CVPR_2024_paper.html) | CVPR 2024 | [Code](https://github.com/ZZZHANG-jx/DocRes) |
+| DocDUR-Net | [DocDUR-Net: Degradation-Aware Unified Document Image Restoration](https://arxiv.org/abs/2611.34860) | arXiv 2026 | - |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
@@ -334,7 +338,10 @@ Domain-specific restoration methods, benchmarks and applications.
 | DiTTo | [DiTTo: Scalable Order-aware All-in-One Image Restoration Agent](https://arxiv.org/abs/2605.30915) | arXiv 2026 | — |
 | HarnessIR | [HarnessIR: Harnessing Multimodal Foundation Models for Universal Real-World Image Restoration](https://arxiv.org/abs/2610.10133) | arXiv 2026 | [Code](https://github.com/PolyU-VCLab/HarnessIR) |
 | PreActIR | [Look Before You Restore: Learning to Predict Before Acting for Agentic Image Restoration](https://arxiv.org/abs/2610.20384) | arXiv 2026 | [Code](https://github.com/House-yuyu/PreActIR) |
+| PrismRestore | [PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration](https://arxiv.org/abs/2611.24915) | arXiv 2026 | - |
+| RegionAgent | [RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration](https://arxiv.org/abs/2611.26179) | arXiv 2026 | - |
 | RIRF | [RIRF: Reasoning Image Restoration Framework](https://arxiv.org/abs/2604.09511) | arXiv 2026 | — |
+| SIR-Agent | [SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement](https://arxiv.org/abs/2611.27285) | arXiv 2026 | - |
 | SkillIR | [SkillIR: Evolving Scene-Aware Skills for Agentic Image Restoration](https://arxiv.org/abs/2609.21468) | arXiv 2026 | — |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
@@ -460,6 +467,7 @@ Single-degradation cloud removal and dehazing benchmarks are included alongside 
 <a id="-recent-updates"></a>
 
 ## Recent Updates
+- **2026-12-07:** Added 7 new papers across All-in-One ([SASFormer](https://arxiv.org/abs/2611.00523), [ExplicitIR](https://arxiv.org/abs/2611.22222)), Agentic ([PrismRestore](https://arxiv.org/abs/2611.24915), [RegionAgent](https://arxiv.org/abs/2611.26179), [SIR-Agent](https://arxiv.org/abs/2611.27285)), Document ([DocDUR-Net](https://arxiv.org/abs/2611.34860)), and Underwater ([PROTEUS](https://arxiv.org/abs/2608.08661)) restoration.
 
 - **2026-11-10:** Expanded the China-based research groups directory to 20 selected teams, with research focus and representative work.
 - **2026-11-09:** Added [DGCL-UIE](https://doi.org/10.1016/j.optlastec.2026.115038) and [DIE2UIE](https://doi.org/10.1016/j.patcog.2026.113121) to the underwater multi-degradation restoration collection.
