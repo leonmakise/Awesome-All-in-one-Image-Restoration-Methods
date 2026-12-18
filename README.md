@@ -428,10 +428,13 @@ Single-degradation cloud removal and dehazing benchmarks are included alongside 
 | PSNR | Peak Signal-to-Noise Ratio | ↑ | Full-reference pixel fidelity |
 | SSIM | Structural Similarity Index | ↑ | Full-reference structural similarity |
 | LPIPS | Learned Perceptual Image Patch Similarity | ↓ | Full-reference perceptual difference |
+| [JLD](https://arxiv.org/abs/2610.05967) | Jacobian Lens Distance | ↓ | Full-reference perceptual distance for aligned RGB pairs (arXiv 2026; [Code](https://github.com/shreshthsaini/jld)) |
 | NIQE | Natural Image Quality Evaluator | ↓ | No-reference perceptual quality |
 | FID | Fréchet Inception Distance | ↓ | Distribution-level perceptual quality |
 
 > Metrics should be interpreted alongside the evaluation protocol and dataset; a lower perceptual distance does not necessarily imply higher pixel-wise fidelity.
+
+> JLD uses aligned reference/test RGB images at native resolution, centre-cropped to multiples of 14 pixels. Its reported performance is weaker on restoration/GAN outputs; assess it alongside other metrics on the target task. Use as a training loss requires separate validation (see the paper's limitations).
 
 ## Related Surveys
 
