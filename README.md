@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="#explore"><img src="https://img.shields.io/badge/papers-184-blue?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="Paper count"></a>
+  <a href="#explore"><img src="https://img.shields.io/badge/papers-192-blue?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="Paper count"></a>
   <a href="#explore"><img src="https://img.shields.io/badge/topics-12-teal?style=flat-square&amp;labelColor=182337&amp;color=a8cfff" alt="Research topic count"></a>
-  <a href="#benchmarks-and-metrics"><img src="https://img.shields.io/badge/datasets-21-orange?style=flat-square&amp;labelColor=182337&amp;color=9bc9bd" alt="Dataset count"></a>
+  <a href="#benchmarks-and-metrics"><img src="https://img.shields.io/badge/datasets-22-orange?style=flat-square&amp;labelColor=182337&amp;color=9bc9bd" alt="Dataset count"></a>
   <a href="https://github.com/leonmakise/Awesome-All-in-one-Image-Restoration-Methods/stargazers"><img src="https://img.shields.io/github/stars/leonmakise/Awesome-All-in-one-Image-Restoration-Methods?style=flat-square&amp;labelColor=182337&amp;color=ffbe98" alt="GitHub stars"></a>
 </p>
 
@@ -37,19 +37,19 @@ Browse papers by topic and publication year. Each paper appears once; **Code** l
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><a href="#all-in-one-image-restoration"><strong>🧩 All-in-One Restoration</strong></a><br><sub>93 papers · Unified models and experts</sub></td>
-    <td width="50%" valign="top"><a href="#adverse-weather-removal"><strong>🌦️ Adverse Weather</strong></a><br><sub>32 papers · Rain · haze · snow</sub></td>
+    <td width="50%" valign="top"><a href="#all-in-one-image-restoration"><strong>🧩 All-in-One Restoration</strong></a><br><sub>94 papers · Unified models and experts</sub></td>
+    <td width="50%" valign="top"><a href="#adverse-weather-removal"><strong>🌦️ Adverse Weather</strong></a><br><sub>34 papers · Rain · haze · snow</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#agentic-image-restoration"><strong>🤖 Agentic Restoration</strong></a><br><sub>14 papers · Planning · tools · feedback</sub></td>
-    <td width="50%" valign="top"><a href="#medical-image-restoration"><strong>🩺 Medical Imaging</strong></a><br><sub>11 papers · Medical image enhancement</sub></td>
+    <td width="50%" valign="top"><a href="#agentic-image-restoration"><strong>🤖 Agentic Restoration</strong></a><br><sub>15 papers · Planning · tools · feedback</sub></td>
+    <td width="50%" valign="top"><a href="#medical-image-restoration"><strong>🩺 Medical Imaging</strong></a><br><sub>12 papers · Medical image enhancement</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#remote-sensing-and-hyperspectral-restoration"><strong>🛰️ Remote Sensing &amp; Hyperspectral</strong></a><br><sub>4 papers · Satellite · spectral imagery</sub></td>
     <td width="50%" valign="top"><a href="#microscopy-and-bioimage-restoration"><strong>🔬 Microscopy &amp; Bioimaging</strong></a><br><sub>3 papers · Cells · fluorescence</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="#underwater-image-restoration"><strong>🌊 Underwater Imaging</strong></a><br><sub>4 papers · Color · visibility</sub></td>
+    <td width="50%" valign="top"><a href="#underwater-image-restoration"><strong>🌊 Underwater Imaging</strong></a><br><sub>5 papers · Color · visibility</sub></td>
     <td width="50%" valign="top"><a href="#document-image-restoration"><strong>📄 Document Restoration</strong></a><br><sub>2 papers · Document enhancement</sub></td>
   </tr>
   <tr>
@@ -58,11 +58,11 @@ Browse papers by topic and publication year. Each paper appears once; **Code** l
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#cultural-heritage-image-restoration"><strong>🎨 Cultural Heritage</strong></a><br><sub>2 papers · Art · murals</sub></td>
-    <td width="50%" valign="top"><a href="#downstream-vision-under-adverse-weather"><strong>🎯 Downstream Vision</strong></a><br><sub>2 papers · Detection · segmentation</sub></td>
+    <td width="50%" valign="top"><a href="#downstream-vision-under-adverse-weather"><strong>🎯 Downstream Vision</strong></a><br><sub>3 papers · Detection · segmentation</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="#vision-language-and-instruction-guided-restoration"><strong>💬 Language &amp; Instructions</strong></a><br><sub>Text guidance · vision-language priors</sub></td>
-    <td width="50%" valign="top"><a href="#benchmarks-and-metrics"><strong>📊 Benchmarks &amp; Metrics</strong></a><br><sub>4 reports · 21 datasets · 5 metrics</sub></td>
+    <td width="50%" valign="top"><a href="#benchmarks-and-metrics"><strong>📊 Benchmarks &amp; Metrics</strong></a><br><sub>5 reports · 22 datasets · 5 metrics</sub></td>
   </tr>
 </table>
 
@@ -194,6 +194,7 @@ Unified restoration methods, from degradation representations and visual prompts
 | SpikeRestormer | [SpikeRestormer: Towards Energy-Efficient All-in-One Image Restoration via Unified Event Reasoning](https://arxiv.org/abs/2608.02290) | arXiv 2026 | — |
 | UnSCAR | [UnSCAR: Universal, Scalable, Controllable, and Adaptable Image Restoration](https://arxiv.org/abs/2603.07406) | arXiv 2026 | — |
 | WaFIR | [WaFIR: Wavelet-Fourier Mixture-of-Experts with Subband-Adaptive Routing for Blind All-in-One Image Restoration](https://arxiv.org/abs/2610.29108) | arXiv 2026 | — |
+| APD-Flow | [APD-Flow: Reward Post-Training for Flow-Matching Image Restoration](https://openreview.net/forum?id=DgqCqFLpTr) | ICLR 2027 | [Project](https://github.com/01NeuralNinja/APD-Flow) |
 | CEL | [Cross-Expert Learning for All-in-One Image Restoration](https://openreview.net/forum?id=lniLpJZgpH) | ICLR 2027 | — |
 | ClearNet | [ClearNet: Degradation-Aware Normalization for Efficient All-in-One Image Restoration](https://arxiv.org/abs/2612.32336) | WACV 2027 | — |
 | DAIR | [Spatially Resolved Priors for All-in-One Image Restoration](https://arxiv.org/abs/2509.17792) | AAAI 2027 | [Code](https://github.com/sharif-apu/DAIR) |
@@ -204,7 +205,7 @@ Unified restoration methods, from degradation representations and visual prompts
 | InCaRP | [Learning Instance-Adaptive Coupled-Axis Relation Prompts for All-in-One Image Restoration](https://openreview.net/forum?id=nZmCdkGowC) | ICLR 2027 | — |
 | PixRestore | [PixRestore: Unified Image Restoration via Pixel Diffusion Transformer](https://arxiv.org/abs/2608.16793) | AAAI 2027 | [Code](https://github.com/csslc/PixRestore) |
 | ReDU-IR | [ReDU-IR: Reconstructible Feature Decomposition and State Complementary Updating for All-in-One Blind Image Restoration](https://openreview.net/forum?id=U1tntSQaWC) | ICLR 2027 | — |
-| RestoreSteer | [RestoreSteer: Adaptive Flow Control for Faithful Image Restoration](https://openreview.net/forum?id=H8qAbQjg0C) | ICLR 2027 | — |
+| RestoreSteer | [RestoreSteer: Adaptive Flow Control for Faithful Image Restoration](https://openreview.net/forum?id=H8qAbQjg0C) | ICLR 2027 | [Code](https://github.com/JinwenRRRR/RestoreSteer) |
 | UniLens | [UniLens: Degradation-Centric Learning and Evaluation for Real-World All-in-One Image Restoration](https://openreview.net/forum?id=ITapj6ebD0) | ICLR 2027 | — |
 | Unlocking All-in-One | [Unlocking All-in-one Restoration From Pre-trained Diffusion Models](https://openreview.net/forum?id=8Lvte2O8bp) | ICLR 2027 | — |
 
@@ -247,17 +248,23 @@ Models for rain, haze, snow, raindrops and mixed weather. Check each paper for i
 | Uncertainty-Gated | [Uncertainty-Guided Adverse Weather Restoration via Gated Transformer Network](https://arxiv.org/abs/2609.02434) | arXiv 2026 | — |
 | Weather-Content Decoupling | [Breaking Weather-Content Coupling: Type-Severity Guided Progressive Disentanglement for All-in-One Infrared Restoration](https://arxiv.org/abs/2609.27317) | arXiv 2026 | — |
 | FReSH-IR | [Efficient All-in-One Weather Restoration using Spectral Harmonization](https://arxiv.org/abs/2609.02839) | WACV 2027 | [Code](https://github.com/cidautai/FReSH-IR) |
+| GeoHaze (dehazing) | [GeoHaze: Geometry-Conditioned Spectral Propagation for Structure-Preserving Image Dehazing](https://openreview.net/forum?id=e4BdeJw74a) | ICLR 2027 | — |
 | Learning from Failure | [Learning from Failure: Leveraging Unreliable Predictions in Semi-Supervised Real-World Adverse Weather Removal](https://arxiv.org/abs/2610.02051) | ICLR 2027 | — |
+| R2AS (dehazing) | [R2AS: Relative-to-Absolute Supervision for Real-World Dehazing](https://openreview.net/forum?id=vDfzO7dndH) | ICLR 2027 | — |
+
+For nighttime video deraining, see [UENR-600K](#multi-weather-datasets).
+
+[CoevoRL](https://github.com/akualubi/CoevoRL) covers real-world adverse weather restoration. The [authors](https://xw-hu.github.io/publications/) list it at AAAI 2027. A manuscript link is pending.
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
 ## Vision-Language and Instruction-Guided Restoration
 
-A thematic index of papers listed above (no duplicate entries).
+A thematic index of papers in this collection.
 
 - **Instruction and text guidance:** [InstructIR](https://arxiv.org/abs/2401.16468) · [InstructRestore](https://papers.neurips.cc/paper_files/paper/2025/hash/3fb97beb678a1c46bf25f40b3a8c6f98-Abstract-Conference.html) · [UniProcessor](https://arxiv.org/abs/2407.20928)
 - **Vision-language priors and optimization:** [DACLIP-UIR](https://arxiv.org/abs/2310.01018) · [LM4LV](https://arxiv.org/abs/2405.15734) · [VLU-Net](https://arxiv.org/abs/2503.16930) · [LDR](https://openaccess.thecvf.com/content/CVPR2024/papers/Yang_Language-driven_All-in-one_Adverse_Weather_Removal_CVPR_2024_paper.pdf)
-- **Agentic planning and verification:** [FAPE-IR](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FAPE-IR_Frequency-Aware_Planning_and_Execution_Framework_for_All-in-One_Image_Restoration_CVPR_2026_paper.html) · [Hybrid Agents](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html) · [PreActIR](https://arxiv.org/abs/2610.20384) · [SkillIR](https://arxiv.org/abs/2609.21468)
+- **Agentic planning and verification:** [FAPE-IR](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FAPE-IR_Frequency-Aware_Planning_and_Execution_Framework_for_All-in-One_Image_Restoration_CVPR_2026_paper.html) · [Hybrid Agents](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hybrid_Agents_for_Image_Restoration_CVPR_2026_paper.html) · [PreActIR](https://arxiv.org/abs/2610.20384) · [SkillIR](https://arxiv.org/abs/2609.21468) · [RegionAgent](https://arxiv.org/abs/2611.26179) · [AgenticDoc](https://arxiv.org/abs/2612.34107)
 
 ## Other Applications
 
@@ -269,6 +276,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | :--- | :--- | :---: | :---: |
 | IDD-AW | [IDD-AW: A Benchmark for Safe and Robust Segmentation of Drive Scenes in Unstructured Traffic and Adverse Weather](https://iddaw.github.io/static/pdfs/IDDAW_WACV24_final.pdf) | WACV 2024 | [Code](https://github.com/Furqan7007/IDDAW_kit) |
 | ROD-Weather | [Robust Object Detection in Challenging Weather Conditions](https://openaccess.thecvf.com/content/WACV2024/papers/Gupta_Robust_Object_Detection_in_Challenging_Weather_Conditions_WACV_2024_paper.pdf) | WACV 2024 | [Code](https://github.com/hgupta01/Weather_Effect_Generator) |
+| TMF (3D detection) | [Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection](https://openreview.net/forum?id=5o0FTJld2s) | ICLR 2027 | [Project](https://github.com/Odyssey1217/TMF) |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
@@ -278,8 +286,9 @@ Domain-specific restoration methods, benchmarks and applications.
 | :--- | :--- | :---: | :---: |
 | DGCL-UIE | [DGCL-UIE: Degradation-guided collaborative learning for all-in-one underwater image enhancement](https://doi.org/10.1016/j.optlastec.2026.115038) | Optics & Laser Technology 2026 | — |
 | DIE2UIE | [Underwater image enhancement via degradation information extraction and guidance](https://doi.org/10.1016/j.patcog.2026.113121) | Pattern Recognition 2026 | [Code](https://github.com/Wang-FuKuan/DIE2UIE) |
-| PROTEUS | [Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control](https://arxiv.org/abs/2608.08661) | arXiv 2026 | - |
 | UniUIR | [Considering Underwater Image Restoration as an All-in-One Learner](https://ieeexplore.ieee.org/document/11202372) | TIP 2025 | [Code](https://github.com/House-yuyu/UniUIR) |
+| PIC-UIE | [PIC-UIE: Predicting Image-Adaptive Corrections for Lightweight Underwater Image Enhancement](https://arxiv.org/abs/2609.33318) | AAAI 2027 | [Code](https://github.com/cunhaozhu/PIC-UIE) |
+| PROTEUS | [Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control](https://arxiv.org/abs/2608.08661) | AAAI 2027 (Oral) | [Code](https://github.com/House-yuyu/PROTEUS) |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
@@ -297,6 +306,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | UniH3 | [UniH³: Unifying Hierarchical Homogeneity and Heterogeneity for All-in-One Medical Image Restoration](https://arxiv.org/abs/2609.11156) | ECCV 2026 | [Code](https://github.com/Yaziwel/UniH3) |
 | MARR | [MARR: Decoupling Policy, Execution, and Calibration for All-in-One Medical Image Restoration](https://arxiv.org/abs/2609.06645) | arXiv 2026 | — |
 | VLDUN | [Vision-Language Controlled Deep Unfolding for Joint Medical Image Restoration and Segmentation](https://arxiv.org/abs/2601.23103) | arXiv 2026 | [Project](https://github.com/cipi666/VLDUN) |
+| EndoTME | [EndoTME: Physics-Inspired Degradation-Aware Trajectory Memory for Endoscopic Video Enhancement](https://openreview.net/forum?id=AeotKSTZrH) | ICLR 2027 | [Project](https://github.com/zhaotong0121/EndoTME) |
 | MoDeFold | [MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration](https://arxiv.org/abs/2612.30009) | ICLR 2027 | [Project](https://github.com/cipi666/MoDeFold) |
 
 > **Scope:** UniMIE provides cross-modality illumination/intensity enhancement. BME-X uses age- and contrast-specific checkpoints. HorusEye's additional SR, slice-thickness reconstruction, metal artifact removal and motion correction tasks require decoder fine-tuning. TAMP supports direct multi-setting CT enhancement; TAMP-S is its optionally adapted variant.
@@ -333,6 +343,8 @@ Domain-specific restoration methods, benchmarks and applications.
 | DocRes | [DocRes: A Generalist Model Toward Unifying Document Image Restoration Tasks](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_DocRes_A_Generalist_Model_Toward_Unifying_Document_Image_Restoration_Tasks_CVPR_2024_paper.html) | CVPR 2024 | [Code](https://github.com/ZZZHANG-jx/DocRes) |
 | DocDUR-Net | [DocDUR-Net: Degradation-Aware Unified Document Image Restoration](https://arxiv.org/abs/2611.34860) | ICIG 2026 | — |
 
+See [AgenticDoc](#agentic-image-restoration) for adaptive enhancement before document parsing.
+
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
 ### Cultural Heritage Image Restoration
@@ -361,7 +373,10 @@ Domain-specific restoration methods, benchmarks and applications.
 | RIRF | [RIRF: Reasoning Image Restoration Framework](https://arxiv.org/abs/2604.09511) | arXiv 2026 | — |
 | SIR-Agent | [SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement](https://arxiv.org/abs/2611.27285) | arXiv 2026 | - |
 | SkillIR | [SkillIR: Evolving Scene-Aware Skills for Agentic Image Restoration](https://arxiv.org/abs/2609.21468) | arXiv 2026 | — |
+| AgenticDoc | [Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing](https://arxiv.org/abs/2612.34107) | ICLR 2027 | — |
 | RegionAgent | [RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration](https://arxiv.org/abs/2611.26179) | ICLR 2027 | — |
+
+[EMir-Agent](https://github.com/jtshou/EMir-Agent) addresses electron microscopy image restoration. The authors list AAAI 2027 on the project page. A manuscript link and implementation are pending.
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
@@ -401,6 +416,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | LoViF 2026 (ECCV) | [The Second LoViF 2026 Challenge on Real-World All-in-One Image Restoration: Methods and Results](https://arxiv.org/abs/2607.21118) | ECCV Workshops 2026 | [Project](https://lovif-eccv2026-workshop.github.io/) |
 | GGT-100K | [GGT-100K: Generative Ground Truth for Generalizable Real-World Image Restoration](https://arxiv.org/abs/2605.31039) | ICLR 2027 | [Code](https://github.com/PolyU-VCLab/GGT-100K) |
 | SurgOmni | [SurgOmni: Towards All-in-One Surgical Video Restoration](https://openreview.net/forum?id=PXdcNKM4si) | ICLR 2027 | [Project](https://simon-leong.github.io/SurgOmni_website/) |
+| UENR-600K | [UENR-600K: A Large-Scale Physically Grounded Dataset for Nighttime Video Deraining](https://arxiv.org/abs/2604.04402) | ICLR 2027 | [Project](https://showlab.github.io/UENR-600K/) |
 
 <sub><a href="#explore">↑ Back to collections</a></sub>
 
@@ -413,6 +429,7 @@ Domain-specific restoration methods, benchmarks and applications.
 | [Outdoor-Rain](https://openaccess.thecvf.com/content_CVPR_2019/papers/Li_Heavy_Rain_Image_Restoration_Integrating_Physics_Model_and_Conditional_Adversarial_CVPR_2019_paper.pdf) | 9000 train/1500 val | [download](https://www.dropbox.com/scl/fo/3c7wutxxmnvd4pwyiwvk8/AM3FAJcvKImc-rgaRUBhr5Q?rlkey=16vbvckaeg9wwk20fww8s9ubd&e=1&dl=0) | CVPR 2019 |
 | [ALL-Weather](https://openaccess.thecvf.com/content/CVPR2022/papers/Valanarasu_TransWeather_Transformer-Based_Restoration_of_Images_Degraded_by_Adverse_Weather_Conditions_CVPR_2022_paper.pdf) | Train (18069): Outdoor-Rain (8250), Snow100K (9001), and Raindrop (818)/Test: Snow100K-L (16801), RaindropA (58), Outdoor-Rain (750) | [download](https://drive.google.com/file/d/1tfeBnjZX1wIhIFPl6HOzzOKOyo0GdGHl/view) | CVPR 2022 |
 | [SeaIceWeather ](https://ieee-dataport.org/documents/seaiceweather) | Training,Testing | — | 2024 |
+| [UENR-600K](https://arxiv.org/abs/2604.04402) | Nighttime video deraining with 600,000 synthetic 1080p frame pairs | [Project](https://showlab.github.io/UENR-600K/) | ICLR 2027 |
 
 ### General Restoration Datasets
 
@@ -494,7 +511,7 @@ Single-degradation cloud removal and dehazing benchmarks are included alongside 
 
 ## Recent Updates
 
-- **2026-12-28:** Added [AAAI, ICLR and WACV 2027 papers](docs/2027-papers.md) on unified restoration, adverse weather, medical imaging and video. New benchmarks include [GGT-100K](#general-restoration-datasets) and [SurgOmni](#medical-imaging-datasets).
+- **2026-12-28:** Added [AAAI, ICLR and WACV 2027 papers](docs/2027-papers.md) on unified restoration, adverse weather, medical imaging and video. See [AgenticDoc](#agentic-image-restoration) for document enhancement and three new benchmarks, [UENR-600K](#multi-weather-datasets), [GGT-100K](#general-restoration-datasets) and [SurgOmni](#medical-imaging-datasets).
 - **2026-12-07:** Added 7 new papers across All-in-One ([SASFormer](https://arxiv.org/abs/2611.00523), [ExplicitIR](https://arxiv.org/abs/2611.22222)), Agentic ([PrismRestore](https://arxiv.org/abs/2611.24915), [RegionAgent](https://arxiv.org/abs/2611.26179), [SIR-Agent](https://arxiv.org/abs/2611.27285)), Document ([DocDUR-Net](https://arxiv.org/abs/2611.34860)), and Underwater ([PROTEUS](https://arxiv.org/abs/2608.08661)) restoration.
 
 - **2026-11-10:** Expanded the China-based research groups directory to 20 selected teams, with research focus and representative work.

@@ -10,6 +10,8 @@
 | [FADIR](https://arxiv.org/abs/2612.19565) | Fidelity and perceptual quality at different sampling noise levels | [Author note on arXiv](https://arxiv.org/abs/2612.19565) |
 | [PixRestore](https://arxiv.org/abs/2608.16793) | Single-step and multi-step pixel diffusion | [Release notes](https://github.com/csslc/PixRestore) |
 | [MoCRA](https://arxiv.org/abs/2608.01829) | Frame quality and temporal stability in 4K video | [Author note on arXiv](https://arxiv.org/abs/2608.01829) |
+| [PIC-UIE](https://arxiv.org/abs/2609.33318) | Predict spatial, luminance and color corrections from a thumbnail and apply them at full resolution | [Authors](https://github.com/cunhaozhu/PIC-UIE) |
+| [PROTEUS](https://arxiv.org/abs/2608.08661) | Guide feature processing and regulate skip connections in underwater restoration | [Author publication list (Oral)](https://house-yuyu.github.io/) |
 
 ## ICLR 2027
 
@@ -32,6 +34,13 @@ The [public index of OpenReview decisions](https://github.com/23whguo/iclr-2027-
 | [SwiftVR](https://openreview.net/forum?id=Jzb31Lw4EY) | Process high-resolution video streams with a one-step generative model. | [OpenReview](https://openreview.net/forum?id=Jzb31Lw4EY&noteId=T9iuvjquHJ) |
 | [GGT-100K](https://openreview.net/forum?id=1n4L8nXB1I) | Pair real degraded inputs with generated targets. The targets are synthetic estimates. | [OpenReview](https://openreview.net/forum?id=1n4L8nXB1I&noteId=go0F0aiv5w) |
 | [SurgOmni](https://openreview.net/forum?id=PXdcNKM4si) | Compare training on paired synthetic videos with evaluation on real surgical footage. | [OpenReview](https://openreview.net/forum?id=PXdcNKM4si&noteId=IKLOVKAo2J) |
+| [APD-Flow](https://openreview.net/forum?id=DgqCqFLpTr) | Compare reward post-training across face restoration, super-resolution and scene text. The paper evaluates multiple backbones. | [OpenReview](https://openreview.net/forum?id=DgqCqFLpTr&noteId=j2TctAxqcT) |
+| [GeoHaze (dehazing)](https://openreview.net/forum?id=e4BdeJw74a) | Use depth to guide the propagation of RGB features in natural and remote-sensing images. | [OpenReview](https://openreview.net/forum?id=e4BdeJw74a&noteId=GsXx1OKetc) |
+| [R2AS (dehazing)](https://openreview.net/forum?id=vDfzO7dndH) | Calibrate relative optical depth across controlled haze levels to supervise a dehazing model on unlabeled real images. | [OpenReview](https://openreview.net/forum?id=vDfzO7dndH&noteId=zTP5CKDzo1) |
+| [TMF (3D detection)](https://openreview.net/forum?id=5o0FTJld2s) | Fuse LiDAR and 4D radar over time for object detection in adverse weather. This work evaluates detection without restoring RGB images. | [OpenReview](https://openreview.net/forum?id=5o0FTJld2s&noteId=Vw32JzrF4J) |
+| [AgenticDoc](https://openreview.net/forum?id=iwIxn4xDDN) | Reassess enhancement tool choices using document parsing feedback. The evaluation measures downstream parsing quality. | [OpenReview](https://openreview.net/forum?id=iwIxn4xDDN&noteId=iFwKbh5Rtg) |
+| [EndoTME](https://openreview.net/forum?id=AeotKSTZrH) | Select reliable past features to enhance endoscopic video under haze, reflections, blur and low contrast. | [OpenReview](https://openreview.net/forum?id=AeotKSTZrH&noteId=CbAXNzw8dY) |
+| [UENR-600K](https://openreview.net/forum?id=axer3X7DeD) | Evaluate nighttime video deraining using paired renders with 3D rain and artificial lighting. | [OpenReview](https://openreview.net/forum?id=axer3X7DeD&noteId=j3avPHefuU) |
 
 ## WACV 2027
 
@@ -39,5 +48,8 @@ The [official program](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers) 
 
 ## Pending a paper link
 
-- [CoevoRL](https://github.com/akualubi/CoevoRL) appears on the [authors’ AAAI publication list](https://xw-hu.github.io/publications/). A public manuscript would allow a check of the weather conditions covered.
+These announcements are separate from the paper count.
+
+- [CoevoRL: Co-Evolving Restoration and Evaluation for Real-World Adverse Weather Image Restoration](https://github.com/akualubi/CoevoRL) appears on the [authors’ AAAI publication list](https://xw-hu.github.io/publications/). A public manuscript would allow a check of the weather conditions covered.
+- [EMir-Agent: An Agent System for EM Image Restoration](https://github.com/jtshou/EMir-Agent) is listed as AAAI 2027 by its authors. They plan to release code and data.
 - [CDTNet](https://github.com/homer40214/CDTNet) appears in the WACV program. Check the manuscript against [DDTNet](https://arxiv.org/abs/2606.16298) before treating it as a separate method.
