@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
   <title id="title">Awesome All-in-One Image Restoration</title>
-  <desc id="desc">A research guide to image restoration. Stylized noisy, rainy and blurred image cards converge toward a clear landscape, illustrating a shared restoration goal.</desc>
+  <desc id="desc">All-in-One Image Restoration. Three views of the same landscape with noise, rain and blur converge on one restored view. The guide covers papers, code and benchmarks.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1"><stop stop-color="#152237"/><stop offset="1" stop-color="#0a1423"/></linearGradient>
     <radialGradient id="halo"><stop stop-color="#38649d" stop-opacity=".3"/><stop offset="1" stop-color="#0a1423" stop-opacity="0"/></radialGradient>

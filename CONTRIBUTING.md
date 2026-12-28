@@ -18,6 +18,8 @@ Use the existing four-column format:
 | :--- | :--- | :---: | :---: |
 | Short name | Official paper link | Verified venue and year | Code, Project or — |
 
+- For a conference update, link the acceptance decision, official program or author announcement in the contribution. Match the title, authors and preprint before updating an existing row. Keep workshop papers labeled separately.
+- Use the canonical OpenReview forum URL for a paper. Put decision links in the [venue notes](docs/2027-papers.md) when documenting a 2027 acceptance.
 - Preserve chronological ordering by verified publication year, or preprint year when publication is not confirmed.
 - Use **Code** for released implementations and **Project** for informational or repository-only pages. Do not add a separate code-status column.
 - Use `—` for unspecified information. Do not infer a publication venue from a repository name.

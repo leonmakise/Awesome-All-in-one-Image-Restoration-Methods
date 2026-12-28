@@ -9,7 +9,7 @@ import re
 import sys
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 START = "<!-- NAVIGATION_START -->"
@@ -67,7 +67,15 @@ def table_rows(lines):
 
 def paper_key(url):
     arxiv = re.search(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})", url)
-    return "arxiv:" + arxiv[1] if arxiv else url.rstrip("/")
+    if arxiv:
+        return "arxiv:" + arxiv[1]
+    # A forum, its decision note and the paper PDF share the same paper ID.
+    parts = urlsplit(url)
+    if parts.hostname in {"openreview.net", "www.openreview.net"} and parts.path.rstrip("/") in {"/forum", "/pdf"}:
+        paper_id = parse_qs(parts.query).get("id")
+        if paper_id:
+            return "openreview:" + paper_id[0]
+    return url.rstrip("/")
 
 
 def catalog_stats(content):
